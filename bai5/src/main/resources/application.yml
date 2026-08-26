@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: bai5
+  datasource:
+    url: jdbc:mysql://localhost:3306/rikkeiexpress?createDatabaseIfNotExist=true
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  ai:
+    openai:
+      base-url: https://openrouter.ai/api/v1
+      api-key: ${OPEN_ROUTER_API_KEY}
+      chat:
+        model: gpt-oss-20b
+    mcp:
+      server:
+        name: mcp-server
+        version: 1.0.0
